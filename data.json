@@ -1,11 +1,23 @@
 {
-  "updated_at": "2026-12-21T12:00:00Z",
+  "updated_at": "2026-12-21T21:09:09Z",
   "title": "Daily Sandbox Brief",
   "items": [
     {
-      "label": "Example Item",
-      "summary": "Replace this with your agent's daily note or ticker watch summary.",
-      "tag": "Watchlist"
+      "label": "Rust 1.75 Released",
+      "summary": "Rust 1.75 introduces async closures and stable support for new standard library APIs.",
+      "tag": "Programming",
+      "url": "https://blog.rust-lang.org"
+    },
+    {
+      "label": "Project Zero Updates",
+      "summary": "Security researchers discuss new mitigation bypass techniques found in modern operating systems.",
+      "tag": "Security"
+    },
+    {
+      "label": "Tailwind CSS v4.0 Alpha",
+      "summary": "The upcoming Tailwind version promises a reimagined engine with significantly faster build times.",
+      "tag": "Web Dev",
+      "url": "https://tailwindcss.com"
     }
   ]
 }
