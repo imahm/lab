@@ -1,1 +1,11 @@
-{}
+{
+  "updated_at": "2026-12-21T12:00:00Z",
+  "title": "Daily Sandbox Brief",
+  "items": [
+    {
+      "label": "Example Item",
+      "summary": "Replace this with your agent's daily note or ticker watch summary.",
+      "tag": "Watchlist"
+    }
+  ]
+}
