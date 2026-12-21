@@ -202,4 +202,180 @@
       footer {
         margin-top: 3.5rem;
         padding-top: 1.25rem;
-        border-top: 1
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.88rem;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <p class="brand">Daily Sandbox</p>
+        <nav aria-label="Primary">
+          <a href="#brief">Brief</a>
+          <a href="#about">About</a>
+          <button id="theme-toggle" type="button" aria-label="Toggle color theme">Theme</button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <h1 id="page-title">Daily Sandbox Brief</h1>
+          <p class="meta" id="updated-at">Loading latest update…</p>
+        </section>
+
+        <section id="brief" aria-live="polite">
+          <div id="items" class="grid"></div>
+          <div id="fallback" class="notice" hidden>
+            <p id="fallback-message">
+              Unable to load <code>data.json</code> right now. Please check back later.
+            </p>
+          </div>
+        </section>
+
+        <section id="about" style="margin-top: 2.5rem;">
+          <h2>About</h2>
+          <p style="color: var(--muted); margin: 0.4rem 0 0;">
+            This page is a personal sandbox updated automatically via <code>data.json</code>.
+            Any market or watchlist summaries are for experimentation only and not financial
+            advice.
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <span>&copy; <span id="year"></span> Personal Sandbox</span>
+        <span>Built with plain HTML, CSS &amp; JSON</span>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Theme toggle
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") {
+        root.setAttribute("data-theme", saved);
+      }
+
+      btn.addEventListener("click", () => {
+        const isDark =
+          root.getAttribute("data-theme") === "dark" ||
+          (!root.hasAttribute("data-theme") &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
+        const next = isDark ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        localStorage.setItem("theme", next);
+      });
+
+      // Safe text rendering using DOM nodes (prevents untrusted HTML injection)
+      function showFallback(message, statusLabel) {
+        const fallback = document.getElementById("fallback");
+        const fallbackMsg = document.getElementById("fallback-message");
+        const updatedEl = document.getElementById("updated-at");
+        fallbackMsg.textContent = message;
+        fallback.hidden = false;
+        updatedEl.textContent = statusLabel || "Update unavailable";
+      }
+
+      function isSafeUrl(raw) {
+        try {
+          const u = new URL(raw, window.location.href);
+          return u.protocol === "https:" || u.protocol === "http:";
+        } catch {
+          return false;
+        }
+      }
+
+      function formatTimestamp(isoString) {
+        const d = new Date(isoString);
+        if (Number.isNaN(d.getTime())) return isoString;
+        return d.toLocaleString(undefined, {
+          dateStyle: "medium",
+          timeStyle: "short",
+        });
+      }
+
+      async function loadBrief() {
+        const titleEl = document.getElementById("page-title");
+        const updatedEl = document.getElementById("updated-at");
+        const itemsEl = document.getElementById("items");
+        const fallbackEl = document.getElementById("fallback");
+
+        try {
+          const res = await fetch("./data.json", { cache: "no-store" });
+          if (!res.ok) {
+            throw new Error(`HTTP ${res.status}`);
+          }
+
+          const data = await res.json();
+          if (!data || !Array.isArray(data.items) || data.items.length === 0) {
+            showFallback(
+              "No entries are currently available in data.json.",
+              "Waiting for first update"
+            );
+            return;
+          }
+
+          if (typeof data.title === "string" && data.title.trim()) {
+            titleEl.textContent = data.title.trim();
+            document.title = data.title.trim();
+          }
+
+          updatedEl.textContent = data.updated_at
+            ? `Last updated: ${formatTimestamp(data.updated_at)}`
+            : "Last updated: unknown";
+
+          itemsEl.innerHTML = "";
+          fallbackEl.hidden = true;
+
+          for (const item of data.items) {
+            const card = document.createElement("article");
+            card.className = "card";
+
+            if (item.tag) {
+              const tag = document.createElement("span");
+              tag.className = "tag";
+              tag.textContent = String(item.tag);
+              card.appendChild(tag);
+            }
+
+            const heading = document.createElement("h2");
+            heading.textContent = item.label ? String(item.label) : "Untitled";
+            card.appendChild(heading);
+
+            const body = document.createElement("p");
+            body.textContent = item.summary ? String(item.summary) : "";
+            card.appendChild(body);
+
+            if (item.url && isSafeUrl(String(item.url))) {
+              const link = document.createElement("a");
+              link.href = String(item.url);
+              link.target = "_blank";
+              link.rel = "noopener noreferrer";
+              link.textContent = "Read more →";
+              card.appendChild(link);
+            }
+
+            itemsEl.appendChild(card);
+          }
+        } catch (err) {
+          console.error("Failed to load data.json:", err);
+          showFallback(
+            "Unable to load data.json right now. Make sure the file exists in the repository root and contains valid JSON.",
+            "Failed to load data"
+          );
+        }
+      }
+
+      loadBrief();
+    </script>
+  </body>
+</html>
