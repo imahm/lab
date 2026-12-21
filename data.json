@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-21T21:09:09Z",
+  "updated_at": "2026-12-21T21:47:30Z",
   "title": "Daily Sandbox Brief",
   "items": [
     {
       "label": "Rust 1.75 Released",
-      "summary": "Rust 1.75 introduces async closures and stable support for new standard library APIs.",
-      "tag": "Programming",
+      "summary": "Rust 1.75 stabilizes async fn in traits and new standard library APIs for improved performance.",
+      "tag": "Development",
       "url": "https://blog.rust-lang.org"
     },
     {
-      "label": "Project Zero Updates",
-      "summary": "Security researchers discuss new mitigation bypass techniques found in modern operating systems.",
-      "tag": "Security"
+      "label": "Project Alpha Review",
+      "summary": "Completed code review for the authentication microservice. Minor refactoring needed on token validation.",
+      "tag": "Work"
     },
     {
-      "label": "Tailwind CSS v4.0 Alpha",
-      "summary": "The upcoming Tailwind version promises a reimagined engine with significantly faster build times.",
-      "tag": "Web Dev",
-      "url": "https://tailwindcss.com"
+      "label": "Kubernetes 1.29",
+      "summary": "Key highlights include sidecar containers graduating to stable and enhanced security defaults.",
+      "tag": "Infrastructure",
+      "url": "https://kubernetes.io"
     }
   ]
 }
