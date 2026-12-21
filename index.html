@@ -1,1 +1,205 @@
-hello
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Personal notes, projects, and automated daily briefs." />
+    <title>Daily Sandbox Brief</title>
+    <style>
+      :root {
+        --bg: #f8f9fa;
+        --surface: #ffffff;
+        --text: #181a1f;
+        --muted: #5c6370;
+        --border: #e2e6ec;
+        --accent: #0f62fe;
+        --accent-soft: color-mix(in srgb, var(--accent) 10%, transparent);
+        --warn-bg: #fff8e6;
+        --warn-border: #f0d07a;
+        --warn-text: #5c4600;
+        --radius: 12px;
+        --max-w: 760px;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #0f1115;
+          --surface: #171a21;
+          --text: #eef1f5;
+          --muted: #9aa3b2;
+          --border: #272c37;
+          --accent: #5b9dff;
+          --warn-bg: #2a220c;
+          --warn-border: #665018;
+          --warn-text: #f3d78a;
+        }
+      }
+
+      :root[data-theme="dark"] {
+        --bg: #0f1115;
+        --surface: #171a21;
+        --text: #eef1f5;
+        --muted: #9aa3b2;
+        --border: #272c37;
+        --accent: #5b9dff;
+        --warn-bg: #2a220c;
+        --warn-border: #665018;
+        --warn-text: #f3d78a;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.65;
+        background: var(--bg);
+        color: var(--text);
+      }
+
+      .wrap {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-bottom: 1.5rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .brand {
+        font-size: 1.25rem;
+        font-weight: 700;
+        letter-spacing: -0.015em;
+        margin: 0;
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        font-size: 0.95rem;
+      }
+
+      nav a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+
+      nav a:hover,
+      nav a:focus-visible {
+        color: var(--accent);
+      }
+
+      #theme-toggle {
+        border: 1px solid var(--border);
+        background: var(--surface);
+        color: var(--text);
+        border-radius: 8px;
+        padding: 0.35rem 0.65rem;
+        font: inherit;
+        font-size: 0.85rem;
+        cursor: pointer;
+      }
+
+      #theme-toggle:hover {
+        border-color: var(--accent);
+      }
+
+      main {
+        margin-top: 2.25rem;
+      }
+
+      .hero h1 {
+        font-size: clamp(1.85rem, 4vw, 2.5rem);
+        line-height: 1.15;
+        letter-spacing: -0.025em;
+        margin: 0 0 0.5rem;
+      }
+
+      .meta {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1rem;
+        margin-top: 2rem;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.25rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.45rem;
+      }
+
+      .tag {
+        display: inline-block;
+        align-self: flex-start;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        color: var(--accent);
+        background: var(--accent-soft);
+        border-radius: 999px;
+        padding: 0.15rem 0.55rem;
+      }
+
+      .card h2 {
+        font-size: 1.05rem;
+        margin: 0;
+      }
+
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+
+      .card a {
+        margin-top: auto;
+        padding-top: 0.5rem;
+        color: var(--accent);
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .card a:hover {
+        text-decoration: underline;
+      }
+
+      .notice {
+        margin-top: 2rem;
+        padding: 1rem 1.25rem;
+        border-radius: var(--radius);
+        border: 1px solid var(--warn-border);
+        background: var(--warn-bg);
+        color: var(--warn-text);
+        font-size: 0.94rem;
+      }
+
+      .notice p {
+        margin: 0;
+      }
+
+      footer {
+        margin-top: 3.5rem;
+        padding-top: 1.25rem;
+        border-top: 1
