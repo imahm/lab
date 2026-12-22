@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-21T22:17:43Z",
-  "title": "Engineering and Research Sandbox",
+  "updated_at": "2026-12-22T14:37:26Z",
+  "title": "Engineering and Research Sandbox Brief",
   "items": [
     {
       "label": "GitHub Actions",
-      "summary": "Review workflow caching strategies and least-privilege token permissions across internal repositories.",
-      "tag": "CI-CD \u00b7 watchlist"
+      "summary": "Review workflow caching strategies and verify least-privilege token permissions across automation scripts.",
+      "tag": "ci-cd \u00b7 check"
     },
     {
       "label": "Python stdlib",
-      "summary": "Explore pathlib and itertools modules for cleaner file system traversal and memory-efficient iteration.",
-      "tag": "Python \u00b7 note"
+      "summary": "Keep evergreen notes on concurrent futures, pathlib, and typing patterns for robust utility modules.",
+      "tag": "reference \u00b7 note"
     },
     {
-      "label": "Static site security",
-      "summary": "Verify Content Security Policy headers and strict subresource integrity attributes on all deployment assets.",
-      "tag": "Security \u00b7 check"
+      "label": "Static Site Security",
+      "summary": "Audit Content Security Policy headers and ensure strict subresource integrity rules for embedded assets.",
+      "tag": "security \u00b7 check"
     },
     {
       "label": "VTI and SCHD",
-      "summary": "Monitor long-term asset allocation targets and review annual expense ratios for core holdings.",
-      "tag": "Portfolio \u00b7 watchlist"
+      "summary": "Monitor core equity and dividend ETF allocation targets and review annual expense ratios in the sandbox portfolio.",
+      "tag": "portfolio \u00b7 watchlist"
     }
   ]
 }
