@@ -1,26 +1,31 @@
 {
-  "updated_at": "2026-12-22T14:37:26Z",
+  "updated_at": "2026-12-23T14:38:58Z",
   "title": "Engineering and Research Sandbox Brief",
   "items": [
     {
       "label": "GitHub Actions",
-      "summary": "Review workflow caching strategies and verify least-privilege token permissions across automation scripts.",
-      "tag": "ci-cd \u00b7 check"
+      "summary": "Review least-privilege permissions and pin third-party action SHAs for secure CI/CD pipelines.",
+      "tag": "CI/CD \u00b7 check"
     },
     {
       "label": "Python stdlib",
-      "summary": "Keep evergreen notes on concurrent futures, pathlib, and typing patterns for robust utility modules.",
-      "tag": "reference \u00b7 note"
+      "summary": "Explore built-in modules like itertools and functools to reduce external dependencies in scripts.",
+      "tag": "Python \u00b7 note"
     },
     {
       "label": "Static Site Security",
-      "summary": "Audit Content Security Policy headers and ensure strict subresource integrity rules for embedded assets.",
-      "tag": "security \u00b7 check"
+      "summary": "Audit Content Security Policy headers and verify subresource integrity for embedded assets.",
+      "tag": "Security \u00b7 check"
     },
     {
-      "label": "VTI and SCHD",
-      "summary": "Monitor core equity and dividend ETF allocation targets and review annual expense ratios in the sandbox portfolio.",
-      "tag": "portfolio \u00b7 watchlist"
+      "label": "VTI",
+      "summary": "Monitor broad market total stock index allocation and review portfolio rebalancing thresholds.",
+      "tag": "Finance \u00b7 watchlist"
+    },
+    {
+      "label": "SCHD",
+      "summary": "Track dividend growth index holdings and check annual expense ratio updates.",
+      "tag": "Finance \u00b7 watchlist"
     }
   ]
 }
