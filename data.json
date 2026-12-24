@@ -1,31 +1,26 @@
 {
-  "updated_at": "2026-12-23T14:38:58Z",
+  "updated_at": "2026-12-24T14:37:10Z",
   "title": "Engineering and Research Sandbox Brief",
   "items": [
     {
       "label": "GitHub Actions",
-      "summary": "Review least-privilege permissions and pin third-party action SHAs for secure CI/CD pipelines.",
-      "tag": "CI/CD \u00b7 check"
+      "summary": "Review workflow caching strategies and verify least-privilege token permissions across reusable workflows.",
+      "tag": "ci-cd \u00b7 check"
     },
     {
       "label": "Python stdlib",
-      "summary": "Explore built-in modules like itertools and functools to reduce external dependencies in scripts.",
-      "tag": "Python \u00b7 note"
+      "summary": "Explore underutilized modules like itertools, functools, and pathlib for cleaner utility scripting patterns.",
+      "tag": "python \u00b7 note"
     },
     {
-      "label": "Static Site Security",
-      "summary": "Audit Content Security Policy headers and verify subresource integrity for embedded assets.",
-      "tag": "Security \u00b7 check"
+      "label": "Static site security",
+      "summary": "Audit Content Security Policy headers, subresource integrity attributes, and dependency scanning setup.",
+      "tag": "security \u00b7 check"
     },
     {
-      "label": "VTI",
-      "summary": "Monitor broad market total stock index allocation and review portfolio rebalancing thresholds.",
-      "tag": "Finance \u00b7 watchlist"
-    },
-    {
-      "label": "SCHD",
-      "summary": "Track dividend growth index holdings and check annual expense ratio updates.",
-      "tag": "Finance \u00b7 watchlist"
+      "label": "VTI and SCHD",
+      "summary": "Monitor long-term asset allocation targets and verify annual expense ratios for core holdings.",
+      "tag": "finance \u00b7 watchlist"
     }
   ]
 }
