@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-24T14:37:10Z",
+  "updated_at": "2026-12-25T14:35:36Z",
   "title": "Engineering and Research Sandbox Brief",
   "items": [
     {
       "label": "GitHub Actions",
-      "summary": "Review workflow caching strategies and verify least-privilege token permissions across reusable workflows.",
+      "summary": "Review workflow caching strategies and verify least-privilege token permissions across reusable pipelines.",
       "tag": "ci-cd \u00b7 check"
     },
     {
       "label": "Python stdlib",
-      "summary": "Explore underutilized modules like itertools, functools, and pathlib for cleaner utility scripting patterns.",
-      "tag": "python \u00b7 note"
+      "summary": "Explore built-in modules like itertools, functools, and pathlib for optimizing common utility functions.",
+      "tag": "reference \u00b7 note"
     },
     {
-      "label": "Static site security",
-      "summary": "Audit Content Security Policy headers, subresource integrity attributes, and dependency scanning setup.",
+      "label": "Static Site Security",
+      "summary": "Audit Content Security Policy headers and subresource integrity tags for deployed documentation sites.",
       "tag": "security \u00b7 check"
     },
     {
       "label": "VTI and SCHD",
-      "summary": "Monitor long-term asset allocation targets and verify annual expense ratios for core holdings.",
-      "tag": "finance \u00b7 watchlist"
+      "summary": "Monitor long-term portfolio allocation drift, dividend reinvestment settings, and overall expense ratios.",
+      "tag": "portfolio \u00b7 watchlist"
     }
   ]
 }
