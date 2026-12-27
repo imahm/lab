@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-26T14:20:20Z",
-  "title": "Engineering and Research Sandbox Brief",
+  "updated_at": "2026-12-27T14:23:05Z",
+  "title": "Engineering and Research Sandbox",
   "items": [
     {
       "label": "GitHub Actions",
-      "summary": "Review workflow caching strategies and verify least-privilege token permissions across internal repositories.",
-      "tag": "ci-cd \u00b7 check"
+      "summary": "Review workflow caching strategies and least-privilege token permissions across private repositories.",
+      "tag": "CI/CD \u00b7 watchlist"
     },
     {
-      "label": "Python Stdlib",
-      "summary": "Explore built-in modules for data manipulation and concurrency patterns before introducing third-party dependencies.",
-      "tag": "languages \u00b7 note"
+      "label": "Python stdlib",
+      "summary": "Explore pathlib and itertools recipes for efficient local file parsing and iterator manipulation.",
+      "tag": "Python \u00b7 note"
     },
     {
       "label": "Static Site Security",
-      "summary": "Audit Content Security Policy headers and ensure subresource integrity attributes are applied correctly.",
-      "tag": "security \u00b7 check"
+      "summary": "Verify Content Security Policy headers and subresource integrity tags on published output.",
+      "tag": "Security \u00b7 check"
     },
     {
-      "label": "VTI and SCHD",
-      "summary": "Monitor core portfolio asset allocation targets and review annual expense ratios for long-term drift.",
-      "tag": "finance \u00b7 watchlist"
+      "label": "VTI & SCHD",
+      "summary": "Monitor long-term asset allocation targets and review annual expense ratios for core holdings.",
+      "tag": "Portfolio \u00b7 watchlist"
     }
   ]
 }
