@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-27T14:23:05Z",
-  "title": "Engineering and Research Sandbox",
+  "updated_at": "2026-12-28T14:41:30Z",
+  "title": "Engineering and Research Sandbox Brief",
   "items": [
     {
       "label": "GitHub Actions",
-      "summary": "Review workflow caching strategies and least-privilege token permissions across private repositories.",
-      "tag": "CI/CD \u00b7 watchlist"
+      "summary": "Review workflow permission scopes and pin actions to specific commit SHAs for enhanced supply chain security.",
+      "tag": "ci \u00b7 check"
     },
     {
       "label": "Python stdlib",
-      "summary": "Explore pathlib and itertools recipes for efficient local file parsing and iterator manipulation.",
-      "tag": "Python \u00b7 note"
+      "summary": "Explore underutilized modules like graphlib and zoneinfo for standard data structure and time zone handling.",
+      "tag": "python \u00b7 note"
     },
     {
       "label": "Static Site Security",
-      "summary": "Verify Content Security Policy headers and subresource integrity tags on published output.",
-      "tag": "Security \u00b7 check"
+      "summary": "Audit Content Security Policy headers and ensure robust subresource integrity attributes on all external scripts.",
+      "tag": "security \u00b7 watchlist"
     },
     {
-      "label": "VTI & SCHD",
-      "summary": "Monitor long-term asset allocation targets and review annual expense ratios for core holdings.",
-      "tag": "Portfolio \u00b7 watchlist"
+      "label": "VTI and SCHD",
+      "summary": "Monitor core portfolio allocation targets and review annual expense ratios against long-term financial goals.",
+      "tag": "finance \u00b7 watchlist"
     }
   ]
 }
