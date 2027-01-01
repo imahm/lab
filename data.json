@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-31T14:40:02Z",
-  "title": "Engineering and Research Sandbox Brief",
+  "updated_at": "2027-01-01T14:38:55Z",
+  "title": "Engineering and Research Sandbox Watchlist",
   "items": [
     {
       "label": "GitHub Actions",
-      "summary": "Review least-privilege permissions and token scopes across reusable workflows to harden CI/CD pipelines.",
-      "tag": "CI/CD \u00b7 check"
+      "summary": "Review workflow permission scopes and pin actions by immutable commit hashes rather than floating tags for security.",
+      "tag": "DevOps \u00b7 check"
     },
     {
       "label": "Python stdlib",
-      "summary": "Explore built-in modules like itertools and functools for optimized data transformations without external dependencies.",
+      "summary": "Explore built-in modules like itertools and functools for cleaner functional patterns before adding external dependencies.",
       "tag": "Development \u00b7 note"
     },
     {
       "label": "Static Site Security",
-      "summary": "Audit Content Security Policy headers and dependency subresource integrity hashes before deployment.",
-      "tag": "Security \u00b7 check"
+      "summary": "Audit Content Security Policy headers and subresource integrity tags for all third-party scripts loaded on static pages.",
+      "tag": "Security \u00b7 watchlist"
     },
     {
       "label": "VTI and SCHD",
-      "summary": "Monitor long-term index allocation drift and verify upcoming dividend reinvestment schedules.",
-      "tag": "Portfolio \u00b7 watchlist"
+      "summary": "Monitor target asset allocation percentages and review annual expense ratios during the upcoming portfolio rebalancing window.",
+      "tag": "Finance \u00b7 watchlist"
     }
   ]
 }
